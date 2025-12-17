@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas
+matplotlib
+seaborn
+scikit-learn
+librosa
+soundfile
+scipy
+joblib
+tqdm
+opencv-python
+tensorflow-macos
+tensorflow-metal
